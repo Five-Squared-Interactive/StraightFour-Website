@@ -1,1 +1,0 @@
-import{w as e}from"./gltfChunk-ZA8U-gpd.js";export{e as pbrPixelShader};
